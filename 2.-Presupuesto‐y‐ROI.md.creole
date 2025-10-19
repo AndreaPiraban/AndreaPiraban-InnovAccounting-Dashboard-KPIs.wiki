@@ -1,0 +1,54 @@
+# 💰 Presupuesto e Inversión – Proyecto InnovAccounting S.A.S
+
+---
+
+## 📌 Objetivo
+Definir los costos de inversión requeridos para el desarrollo, implementación y documentación del aplicativo de KPIs, así como el cálculo de su Retorno sobre la Inversión (ROI).
+
+---
+
+## 🧾 Desglose de Inversión
+
+| Categoría | Descripción | Costo Estimado (COP) | % |
+| **1. Recursos Humanos – Desarrollo** | Honorarios backend y frontend (Go, Node.js, Docker) | $9.000.000 | 47% |
+| **2. Recurso Humano – Contable / KPIs** | Mónica Pirabán y Juan Latras (análisis de indicadores y validación contable) | $4.000.000 | 21% |
+| **3. Infraestructura Técnica** | Hosting, dominio y entornos de prueba | $1.200.000 | 6% |
+| **4. Herramientas de Desarrollo** | Licencias GitHub Pro, Lucidchart, Power BI | $900.000 | 5% |
+| **5. Gestión del Proyecto** | Coordinación, actas, minutas y documentación Wiki | $1.500.000 | 8% |
+| **6. Capacitación y Soporte Técnico** | Entrenamiento del equipo en Go, Docker y BI | $800.000 | 4% |
+| **7. Contingencias (10%)** | Fondo de imprevistos | $1.740.000 | 9% |
+| **💵 TOTAL INVERSIÓN** |  | **$19.140.000** | **100%** |
+
+---
+
+## 📈 Evaluación del ROI
+
+| Año | Inversión | Ingresos Estimados | Flujo Neto | ROI Anual | Flujo Acumulado |
+| Año 0 | -$19.140.000 | — | -$19.140.000 | — | -$19.140.000 |
+| Año 1 | — | $22.000.000 | +$2.860.000 | **115%** | +$2.860.000 |
+| Año 2 | — | $24.200.000 | +$24.200.000 | **241%** | +$27.060.000 |
+
+---
+
+## 📊 Gráfica del ROI
+![ROI Escenario Optimista](ROI_InnovAccounting_Escenario_Optimista.png)
+
+> En el **primer año**, el proyecto recupera la inversión y alcanza un **ROI del 115%**.  
+> En el **segundo año**, el retorno acumulado es del **241%**, con utilidad neta de **$27.060.000 COP**.
+
+---
+
+## 🧮 Indicadores Financieros Clave
+| Indicador | Valor | Interpretación |
+| ROI (2 años) | 241% | Alta rentabilidad |
+| Punto de equilibrio | 1 año | Se recupera en el primer año |
+| TIR (aprox.) | 45% | Excelente para proyectos tecnológicos |
+| VAN (10%) | $3.820.000 | Proyecto rentable a tasa estándar |
+
+---
+
+## 💬 Conclusión
+El proyecto es **financieramente viable**:  
+- Recupera su inversión en el primer año.  
+- Duplica el capital inicial en el segundo.  
+- Genera valor sostenido para InnovAccounting S.A.S.  
